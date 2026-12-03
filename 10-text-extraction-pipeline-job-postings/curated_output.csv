@@ -1,0 +1,4 @@
+source_file,job_title,organization,location,pay,skills
+posting_01.txt,Data Curation Specialist,Acme Health,"Houston, TX","$68,000 - $82,000","SQL, data documentation, and stakeholder communication"
+posting_02.txt,Senior Data Steward,Northline Freight,"Dallas, TX","$95,000","metadata management, governance, and vendor oversight"
+posting_03.txt,Junior Data Analyst,City of Round Rock,"Round Rock, TX",,spreadsheets and reporting. Pay not listed

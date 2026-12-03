@@ -1,0 +1,15 @@
+column,metric,distance,mean_real,mean_syn
+age,KS,0.058,54.3,54.2
+trestbps,KS,0.068,132.2,132.0
+chol,KS,0.027,246.9,247.6
+thalach,KS,0.048,150.5,151.3
+oldpeak,KS,0.467,1.1,0.2
+sex,TVD,0.052,,
+cp,TVD,0.062,,
+fbs,TVD,0.039,,
+restecg,TVD,0.006,,
+exang,TVD,0.02,,
+slope,TVD,0.006,,
+ca,TVD,0.047,,
+thal,TVD,0.013,,
+disease,TVD,0.027,,

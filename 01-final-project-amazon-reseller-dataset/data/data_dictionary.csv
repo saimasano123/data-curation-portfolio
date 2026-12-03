@@ -1,0 +1,29 @@
+column,type,missing,description
+asin,str,189,Amazon product ID from the product link; blank if the link was missing
+dedup_key_type,str,0,"ASIN, or TITLE when the row had no product link"
+source_row,int64,0,Line number in the raw CSV
+collected_date,str,0,Day the source author scraped the row (21-30 Aug 2025)
+title,str,0,Product title as scraped
+monthly_units_min,float64,1123,Lower bound of 'bought in past month' (2K+ -> 2000). Not an exact count
+velocity_status,str,0,"PARSED_INTEGER, PARSED_K, PARSE_FAILED_ANOMALY or MISSING_VALUE"
+raw_bought_text,str,172,Original purchase text
+price_usd,float64,2807,Current price in US dollars
+list_price_usd,float64,6050,Price before discount; blank if no discount
+has_discount,bool,0,True if a list price was shown
+raw_price,str,2807,Original current price text
+raw_listed_price,str,0,Original list price text
+rating_num,float64,65,Star rating 1-5
+raw_rating,str,65,Original rating text
+reviews_num,Int64,65,Number of reviews
+raw_reviews,str,65,Original review count text
+sponsored,bool,0,True if a paid placement
+has_buy_box,bool,0,True if an 'Add to cart' Buy Box was captured
+has_best_seller_badge,bool,0,True if labeled Best Seller
+has_coupon,bool,0,True if a coupon was shown
+is_protection_plan,bool,0,"True for Asurion protection plans (a service, not a product)"
+is_best_seller,str,0,Original badge text
+is_couponed,str,0,Original coupon text
+delivery_details,str,2816,Original delivery text
+has_velocity,bool,0,True if monthly_units_min exists
+has_price,bool,0,True if price_usd exists
+assessable,bool,0,"True if velocity, price and Buy Box all exist and the row is not a protection plan"

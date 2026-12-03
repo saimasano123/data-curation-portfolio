@@ -1,0 +1,712 @@
+{
+ "raw_rows": 303,
+ "raw_sha256": "7c3014365675306819510a49ff289efbec1d1a6a666a2dc7652f1547b383d859",
+ "invalid_rows": 7,
+ "invalid_rows_female": 1,
+ "exact_duplicates_after_invalid_drop": 0,
+ "clean_rows": 296,
+ "real_group_counts": {
+  "M+": 112,
+  "M-": 89,
+  "F-": 71,
+  "F+": 24
+ },
+ "train_rows": 207,
+ "hold_rows": 89,
+ "train_group_counts": {
+  "M+": 78,
+  "M-": 62,
+  "F-": 50,
+  "F+": 17
+ },
+ "hold_group_counts": {
+  "M+": 34,
+  "M-": 27,
+  "F-": 21,
+  "F+": 7
+ },
+ "generator": {
+  "tool": "SDV 2.0.0 GaussianCopulaSynthesizer",
+  "params": {
+   "enforce_min_max_values": true,
+   "enforce_rounding": true,
+   "locales": [
+    "en_US"
+   ],
+   "numerical_distributions": {},
+   "default_distribution": "beta"
+  }
+ },
+ "learned_distributions": {
+  "age": "beta",
+  "sex": "beta",
+  "cp": "beta",
+  "trestbps": "beta",
+  "chol": "beta",
+  "fbs": "beta",
+  "restecg": "beta",
+  "thalach": "beta",
+  "exang": "beta",
+  "oldpeak": "beta",
+  "slope": "beta",
+  "ca": "beta",
+  "thal": "beta",
+  "disease": "beta"
+ },
+ "oldpeak_zero_share": {
+  "real_train": 0.319,
+  "U": 0.599,
+  "real_train_p90": 2.8800000000000012,
+  "U_p90": 0.7
+ },
+ "ordinal_means_by_disease": {
+  "ca": {
+   "real": {
+    "0": 0.29,
+    "1": 1.11
+   },
+   "U": {
+    "0": 0.74,
+    "1": 0.68
+   }
+  },
+  "slope": {
+   "real": {
+    "0": 1.62,
+    "1": 1.16
+   },
+   "U": {
+    "0": 1.42,
+    "1": 1.42
+   }
+  },
+  "cp": {
+   "real": {
+    "0": 1.26,
+    "1": 0.43
+   },
+   "U": {
+    "0": 1.04,
+    "1": 0.91
+   }
+  },
+  "thal": {
+   "real": {
+    "0": 2.12,
+    "1": 2.59
+   },
+   "U": {
+    "0": 2.24,
+    "1": 2.39
+   }
+  }
+ },
+ "reproducible_same_seed": true,
+ "rules_real_train": {
+  "invalid_ca": 0,
+  "invalid_thal": 0,
+  "hr_above_age_max+15": 6,
+  "oldpeak_neg": 0,
+  "bp_out_90_200": 0,
+  "any": 6,
+  "n": 207
+ },
+ "rules_U": {
+  "invalid_ca": 0,
+  "invalid_thal": 0,
+  "hr_above_age_max+15": 45,
+  "oldpeak_neg": 0,
+  "bp_out_90_200": 0,
+  "any": 45,
+  "n": 1000
+ },
+ "rules_G": {
+  "invalid_ca": 0,
+  "invalid_thal": 0,
+  "hr_above_age_max+15": 6,
+  "oldpeak_neg": 0,
+  "bp_out_90_200": 0,
+  "any": 6,
+  "n": 300
+ },
+ "exact_copies_of_train_U": 0,
+ "exact_copies_of_train_G": 0,
+ "duplicates_within_U": 0,
+ "duplicates_within_G": 0,
+ "fidelity_U": [
+  {
+   "column": "age",
+   "metric": "KS",
+   "distance": 0.058,
+   "mean_real": 54.3,
+   "mean_syn": 54.2
+  },
+  {
+   "column": "trestbps",
+   "metric": "KS",
+   "distance": 0.068,
+   "mean_real": 132.2,
+   "mean_syn": 132.0
+  },
+  {
+   "column": "chol",
+   "metric": "KS",
+   "distance": 0.027,
+   "mean_real": 246.9,
+   "mean_syn": 247.6
+  },
+  {
+   "column": "thalach",
+   "metric": "KS",
+   "distance": 0.048,
+   "mean_real": 150.5,
+   "mean_syn": 151.3
+  },
+  {
+   "column": "oldpeak",
+   "metric": "KS",
+   "distance": 0.467,
+   "mean_real": 1.1,
+   "mean_syn": 0.2
+  },
+  {
+   "column": "sex",
+   "metric": "TVD",
+   "distance": 0.052,
+   "mean_real": "",
+   "mean_syn": ""
+  },
+  {
+   "column": "cp",
+   "metric": "TVD",
+   "distance": 0.062,
+   "mean_real": "",
+   "mean_syn": ""
+  },
+  {
+   "column": "fbs",
+   "metric": "TVD",
+   "distance": 0.039,
+   "mean_real": "",
+   "mean_syn": ""
+  },
+  {
+   "column": "restecg",
+   "metric": "TVD",
+   "distance": 0.006,
+   "mean_real": "",
+   "mean_syn": ""
+  },
+  {
+   "column": "exang",
+   "metric": "TVD",
+   "distance": 0.02,
+   "mean_real": "",
+   "mean_syn": ""
+  },
+  {
+   "column": "slope",
+   "metric": "TVD",
+   "distance": 0.006,
+   "mean_real": "",
+   "mean_syn": ""
+  },
+  {
+   "column": "ca",
+   "metric": "TVD",
+   "distance": 0.047,
+   "mean_real": "",
+   "mean_syn": ""
+  },
+  {
+   "column": "thal",
+   "metric": "TVD",
+   "distance": 0.013,
+   "mean_real": "",
+   "mean_syn": ""
+  },
+  {
+   "column": "disease",
+   "metric": "TVD",
+   "distance": 0.027,
+   "mean_real": "",
+   "mean_syn": ""
+  }
+ ],
+ "corr_mean_abs_diff_U": 0.125,
+ "corr_top_diffs_U": [
+  [
+   "slope",
+   "oldpeak",
+   -0.64,
+   -0.08
+  ],
+  [
+   "ca",
+   "disease",
+   0.45,
+   -0.03
+  ],
+  [
+   "ca",
+   "age",
+   0.4,
+   -0.0
+  ],
+  [
+   "slope",
+   "disease",
+   -0.39,
+   0.0
+  ],
+  [
+   "slope",
+   "thalach",
+   0.43,
+   0.07
+  ]
+ ],
+ "coverage_cells": [
+  [
+   "F",
+   "<45",
+   "0",
+   "14",
+   "23",
+   "4.7",
+   "2.3"
+  ],
+  [
+   "F",
+   "<45",
+   "1",
+   "1",
+   "17",
+   "0.3",
+   "1.7"
+  ],
+  [
+   "F",
+   "45-54",
+   "0",
+   "23",
+   "88",
+   "7.8",
+   "8.8"
+  ],
+  [
+   "F",
+   "45-54",
+   "1",
+   "1",
+   "51",
+   "0.3",
+   "5.1"
+  ],
+  [
+   "F",
+   "55-64",
+   "0",
+   "19",
+   "76",
+   "6.4",
+   "7.6"
+  ],
+  [
+   "F",
+   "55-64",
+   "1",
+   "20",
+   "66",
+   "6.8",
+   "6.6"
+  ],
+  [
+   "F",
+   "65+",
+   "0",
+   "15",
+   "29",
+   "5.1",
+   "2.9"
+  ],
+  [
+   "F",
+   "65+",
+   "1",
+   "2",
+   "26",
+   "0.7",
+   "2.6"
+  ],
+  [
+   "M",
+   "<45",
+   "0",
+   "26",
+   "54",
+   "8.8",
+   "5.4"
+  ],
+  [
+   "M",
+   "<45",
+   "1",
+   "12",
+   "42",
+   "4.1",
+   "4.2"
+  ],
+  [
+   "M",
+   "45-54",
+   "0",
+   "33",
+   "100",
+   "11.1",
+   "10.0"
+  ],
+  [
+   "M",
+   "45-54",
+   "1",
+   "28",
+   "111",
+   "9.5",
+   "11.1"
+  ],
+  [
+   "M",
+   "55-64",
+   "0",
+   "24",
+   "119",
+   "8.1",
+   "11.9"
+  ],
+  [
+   "M",
+   "55-64",
+   "1",
+   "54",
+   "133",
+   "18.2",
+   "13.3"
+  ],
+  [
+   "M",
+   "65+",
+   "0",
+   "6",
+   "25",
+   "2.0",
+   "2.5"
+  ],
+  [
+   "M",
+   "65+",
+   "1",
+   "18",
+   "40",
+   "6.1",
+   "4.0"
+  ]
+ ],
+ "disease_rate_by_sex": {
+  "real": {
+   "0": 0.253,
+   "1": 0.557
+  },
+  "U": {
+   "0": 0.426,
+   "1": 0.522
+  }
+ },
+ "female_share": {
+  "real": 0.321,
+  "U": 0.376
+ },
+ "gap_compare": [
+  [
+   "age",
+   59.04,
+   57.68,
+   56.24,
+   "F+"
+  ],
+  [
+   "trestbps",
+   146.12,
+   136.21,
+   131.96,
+   "M+"
+  ],
+  [
+   "chol",
+   274.96,
+   259.43,
+   246.43,
+   "M+"
+  ],
+  [
+   "thalach",
+   142.42,
+   136.92,
+   138.21,
+   "M+"
+  ],
+  [
+   "oldpeak",
+   1.84,
+   0.33,
+   1.55,
+   "M+"
+  ],
+  [
+   "cp",
+   0.17,
+   0.58,
+   0.55,
+   "M+"
+  ],
+  [
+   "exang",
+   0.58,
+   0.58,
+   0.54,
+   "F+"
+  ],
+  [
+   "ca",
+   1.29,
+   0.78,
+   1.12,
+   "M+"
+  ],
+  [
+   "thal",
+   2.5,
+   2.38,
+   2.57,
+   "F+"
+  ],
+  [
+   "slope",
+   0.96,
+   1.35,
+   1.21,
+   "M+"
+  ]
+ ],
+ "G_age_bands": {
+  "<45": 22,
+  "45-54": 78,
+  "55-64": 137,
+  "65+": 63
+ },
+ "realFpos_age_bands": {
+  "<45": 1,
+  "45-54": 1,
+  "55-64": 20,
+  "65+": 2
+ },
+ "holdout_Fpos_combo_covered": [
+  6,
+  7
+ ],
+ "G_distinct_combos": 82,
+ "realFpos_distinct_combos": 16,
+ "privacy": {
+  "median_dcr_holdout_to_train": 2.19,
+  "median_dcr_U_to_train": 2.16,
+  "p5_holdout": 1.27,
+  "U_rows_closer_than_p5": 28,
+  "median_dcr_G_to_train_Fpos": 2.76,
+  "median_dcr_holdFpos_to_train_Fpos": 2.87,
+  "G_rows_closer_than_min_holdout_F+": 28,
+  "train_Fpos_n": 17
+ },
+ "G_nn_concentration_top3_share": 0.487,
+ "utility_summary": [
+  [
+   "lr",
+   "A real only",
+   0.904,
+   0.023,
+   0.915,
+   0.044,
+   0.884,
+   0.034,
+   0.693,
+   0.133,
+   0.971,
+   0.032,
+   0.819,
+   0.073,
+   0.776,
+   0.075
+  ],
+  [
+   "lr",
+   "B synthetic only (U)",
+   0.85,
+   0.06,
+   0.851,
+   0.099,
+   0.831,
+   0.085,
+   0.607,
+   0.201,
+   0.907,
+   0.089,
+   0.737,
+   0.119,
+   0.787,
+   0.118
+  ],
+  [
+   "lr",
+   "C real + 300 synthetic F+",
+   0.829,
+   0.033,
+   0.902,
+   0.057,
+   0.87,
+   0.037,
+   0.964,
+   0.063,
+   0.357,
+   0.172,
+   0.816,
+   0.068,
+   0.739,
+   0.084
+  ],
+  [
+   "lr",
+   "D real + real F+ repeated x4",
+   0.892,
+   0.026,
+   0.912,
+   0.043,
+   0.881,
+   0.03,
+   0.8,
+   0.134,
+   0.8,
+   0.107,
+   0.818,
+   0.062,
+   0.754,
+   0.084
+  ],
+  [
+   "rf",
+   "A real only",
+   0.902,
+   0.025,
+   0.919,
+   0.047,
+   0.879,
+   0.035,
+   0.693,
+   0.162,
+   0.971,
+   0.028,
+   0.812,
+   0.064,
+   0.765,
+   0.066
+  ],
+  [
+   "rf",
+   "B synthetic only (U)",
+   0.831,
+   0.061,
+   0.825,
+   0.105,
+   0.815,
+   0.079,
+   0.571,
+   0.222,
+   0.879,
+   0.087,
+   0.712,
+   0.143,
+   0.77,
+   0.104
+  ],
+  [
+   "rf",
+   "C real + 300 synthetic F+",
+   0.822,
+   0.046,
+   0.882,
+   0.066,
+   0.868,
+   0.04,
+   0.929,
+   0.098,
+   0.331,
+   0.186,
+   0.857,
+   0.056,
+   0.657,
+   0.084
+  ],
+  [
+   "rf",
+   "D real + real F+ repeated x4",
+   0.894,
+   0.029,
+   0.92,
+   0.05,
+   0.874,
+   0.038,
+   0.836,
+   0.106,
+   0.876,
+   0.076,
+   0.806,
+   0.066,
+   0.763,
+   0.069
+  ]
+ ],
+ "utility_cols": [
+  "model",
+  "setup",
+  "auc_all mean",
+  "auc_all std",
+  "auc_F mean",
+  "auc_F std",
+  "auc_M mean",
+  "auc_M std",
+  "recall_F mean",
+  "recall_F std",
+  "spec_F mean",
+  "spec_F std",
+  "recall_M mean",
+  "recall_M std",
+  "spec_M mean",
+  "spec_M std"
+ ],
+ "test_pos_F_per_split": 7,
+ "test_pos_M_per_split": 34,
+ "recallF_C_minus_A_lr": {
+  "mean": 0.271,
+  "reps_better": 20,
+  "reps_worse": 0,
+  "reps_equal": 0
+ },
+ "aucF_C_minus_A_lr": {
+  "mean": -0.013,
+  "reps_better": 7,
+  "reps_worse": 11
+ },
+ "recallM_C_minus_A_lr": {
+  "mean": -0.003,
+  "reps_better": 7,
+  "reps_worse": 7
+ }
+}

@@ -1,0 +1,173 @@
+{
+ "raw_rows": 42675,
+ "raw_columns": 16,
+ "velocity_status_all_rows": {
+  "PARSED_INTEGER": 27716,
+  "PARSE_FAILED_ANOMALY": 7294,
+  "PARSED_K": 4448,
+  "MISSING_VALUE": 3217
+ },
+ "guard_caught": 69,
+ "naive_reviews_lost": 15272,
+ "naive_price_lost": 1192,
+ "unparsed_after_cleaning": {
+  "rating_num": 0,
+  "reviews_num": 0,
+  "price_usd": 0
+ },
+ "asin_found": 40606,
+ "asin_missing": 2069,
+ "titles_with_multiple_asins": 17,
+ "titles_with_asin": 8621,
+ "duplicates_removed_by_asin": 31976,
+ "duplicates_removed_by_title": 1880,
+ "duplicates_removed": 33856,
+ "rows_after_dedup": 8819,
+ "unique_asins": 8630,
+ "products_with_copies": 1031,
+ "max_copies": 456,
+ "duplicate_groups_that_disagree": {
+  "title": 8,
+  "monthly_units_min": 54,
+  "price_usd": 143,
+  "has_buy_box": 46
+ },
+ "assessable": 5225,
+ "empty_badges_share": 0.92,
+ "variant_nan_share": 0.493,
+ "output_rows": 8819,
+ "output_columns": 28,
+ "velocity_status_output": {
+  "PARSED_INTEGER": 5607,
+  "PARSED_K": 2089,
+  "PARSE_FAILED_ANOMALY": 951,
+  "MISSING_VALUE": 172
+ },
+ "velocity_failure_text_top": {
+  "No featured offers available": 771,
+  "List:": 51,
+  "More Buying Choices": 46,
+  "ESRB Rating: Everyone": 27,
+  "Typical:": 21,
+  "ESRB Rating: Rating Pending": 7,
+  "Shop products from small business brands": 5,
+  "List Price:": 5
+ },
+ "coverage": {
+  "sponsored": [
+   {
+    "sponsored": "False",
+    "rows": "8492",
+    "assessable": "5062",
+    "share_assessable": "0.596"
+   },
+   {
+    "sponsored": "True",
+    "rows": "327",
+    "assessable": "163",
+    "share_assessable": "0.498"
+   }
+  ],
+  "price_band": [
+   {
+    "price_band": "<$25",
+    "rows": "1472",
+    "assessable": "1359",
+    "share_assessable": "0.923"
+   },
+   {
+    "price_band": "$25-100",
+    "rows": "2060",
+    "assessable": "1809",
+    "share_assessable": "0.878"
+   },
+   {
+    "price_band": "$100-500",
+    "rows": "2004",
+    "assessable": "1750",
+    "share_assessable": "0.873"
+   },
+   {
+    "price_band": "$500-1,000",
+    "rows": "304",
+    "assessable": "217",
+    "share_assessable": "0.714"
+   },
+   {
+    "price_band": "$1,000+",
+    "rows": "172",
+    "assessable": "90",
+    "share_assessable": "0.523"
+   },
+   {
+    "price_band": "no price",
+    "rows": "2807",
+    "assessable": "0",
+    "share_assessable": "0.0"
+   }
+  ],
+  "dedup_key_type": [
+   {
+    "dedup_key_type": "ASIN",
+    "rows": "8630",
+    "assessable": "5106",
+    "share_assessable": "0.592"
+   },
+   {
+    "dedup_key_type": "TITLE",
+    "rows": "189",
+    "assessable": "119",
+    "share_assessable": "0.63"
+   }
+  ],
+  "collected_date": [
+   {
+    "collected_date": "2025-08-21",
+    "rows": "6473",
+    "assessable": "3933",
+    "share_assessable": "0.608"
+   },
+   {
+    "collected_date": "2025-08-24",
+    "rows": "1893",
+    "assessable": "1055",
+    "share_assessable": "0.557"
+   },
+   {
+    "collected_date": "2025-08-25",
+    "rows": "51",
+    "assessable": "29",
+    "share_assessable": "0.569"
+   },
+   {
+    "collected_date": "2025-08-27",
+    "rows": "54",
+    "assessable": "23",
+    "share_assessable": "0.426"
+   },
+   {
+    "collected_date": "2025-08-29",
+    "rows": "121",
+    "assessable": "66",
+    "share_assessable": "0.545"
+   },
+   {
+    "collected_date": "2025-08-30",
+    "rows": "227",
+    "assessable": "119",
+    "share_assessable": "0.524"
+   }
+  ]
+ },
+ "filter_impact": {
+  "would_be_removed": 3594,
+  "sponsored_share_removed": 0.046,
+  "sponsored_share_kept": 0.031,
+  "no_buy_box_share_removed": 0.909,
+  "over_1000_share_removed": 0.023,
+  "over_1000_share_kept": 0.017,
+  "protection_plans_removed": 665,
+  "median_reviews_removed": 627.0,
+  "median_reviews_kept": 1168.0
+ }
+}
